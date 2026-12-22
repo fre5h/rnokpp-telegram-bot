@@ -1,4 +1,6 @@
-BUILD_ENVS = GOARCH=arm64 GOOS=linux CGO_ENABLED=0
+# Must match the Lambda function architecture: arm64 or amd64 (x86_64).
+ARCH ?= arm64
+BUILD_ENVS = GOARCH=$(ARCH) GOOS=linux CGO_ENABLED=0
 
 .PHONY: aws_lambda test
 

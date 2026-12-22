@@ -1,33 +1,24 @@
 # RNOKPP Telegram Bot
 
-🤖 RNOKPP Telegram Bot. It decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
+‼️ Fully written by humans. 👤
+
+This bot decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
 
 The bot runs as an AWS Lambda behind a Function URL, and receives updates through a Telegram webhook.
 
 [![Build Status](https://img.shields.io/github/actions/workflow/status/fre5h/rnokpp-telegram-bot/ci.yml?branch=main&style=flat-square)](https://github.com/fre5h/rnokpp-telegram-bot/actions?query=workflow%3ACI+branch%3Amain+)
-[![License](https://img.shields.io/github/license/fre5h/rnokpp-telegram-bot?style=flat-square)](https://pkg.go.dev/github.com/fre5h/rnokpp-telegram-bot)
 
 ## Commands
 
-- `/start` – help text.
-- `/getinfo` – asks for an РНОКПП and replies with its gender and birthdate. Typing a number without a command does the same.
-- `/random` – one random valid РНОКПП.
+- `/start` – help text;
+- `/getinfo` – asks for an РНОКПП and replies with its gender and birthdate. Typing a number without a command does the same;
+- `/random` – one random valid РНОКПП;
 - `/randomn` – choose 2, 3, 5, 10 or 20 random valid РНОКПП.
-
-## Configuration
-
-| Variable             | Required | Description                                                         |
-|----------------------|----------|---------------------------------------------------------------------|
-| `TELEGRAM_BOT_TOKEN` | yes      | Bot token from @BotFather. The program refuses to start without it. |
-
-## Development
-
-```sh
-go test -race ./...
-```
 
 ## Build
 
 ```sh
-make aws_lambda
+make test
+make aws_lambda              # archive.zip with the bootstrap binary (linux/arm64)
+make aws_lambda ARCH=amd64   # the same for an x86_64 function
 ```
