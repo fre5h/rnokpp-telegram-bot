@@ -1,10 +1,10 @@
 # RNOKPP Telegram Bot
 
+[![Build Status](https://img.shields.io/github/actions/workflow/status/fre5h/rnokpp-telegram-bot/ci.yml?branch=main&style=flat-square)](https://github.com/fre5h/rnokpp-telegram-bot/actions?query=workflow%3ACI+branch%3Amain+)
+
 This bot decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
 
 The bot runs as an AWS Lambda behind a Function URL, and receives updates through a Telegram webhook.
-
-[![Build Status](https://img.shields.io/github/actions/workflow/status/fre5h/rnokpp-telegram-bot/ci.yml?branch=main&style=flat-square)](https://github.com/fre5h/rnokpp-telegram-bot/actions?query=workflow%3ACI+branch%3Amain+)
 
 ## Commands
 
