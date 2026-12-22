@@ -2,7 +2,7 @@
 
 [![Build Status](https://img.shields.io/github/actions/workflow/status/fre5h/rnokpp-telegram-bot/ci.yml?branch=main&style=flat-square)](https://github.com/fre5h/rnokpp-telegram-bot/actions?query=workflow%3ACI+branch%3Amain+)
 
-Source code of [t.me/rnokpp_bot](t.me/rnokpp_bot)
+Source code of [https://t.me/rnokpp_bot](https://t.me/rnokpp_bot)
 
 This bot decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
 
