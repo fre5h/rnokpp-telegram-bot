@@ -1,6 +1,6 @@
 # RNOKPP Telegram Bot
 
-‼️ Fully written by humans. 👤
+> 🧠 Fully written by humans
 
 This bot decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
 
