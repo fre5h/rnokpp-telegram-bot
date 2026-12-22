@@ -1,7 +1,5 @@
 # RNOKPP Telegram Bot
 
-> 🧠 Fully written by humans
-
 This bot decodes an РНОКПП (Ukrainian tax number) into gender and date of birth, and generates random valid numbers.
 
 The bot runs as an AWS Lambda behind a Function URL, and receives updates through a Telegram webhook.
@@ -22,3 +20,5 @@ make test
 make aws_lambda              # archive.zip with the bootstrap binary (linux/arm64)
 make aws_lambda ARCH=amd64   # the same for an x86_64 function
 ```
+
+> 🧠 Fully written by humans
