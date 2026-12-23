@@ -152,3 +152,5 @@ Do not report vulnerabilities in public issues. Use [GitHub private vulnerabilit
 ## License
 
 By contributing, you agree that your contributions are licensed under the [MIT License](../LICENSE) of this project.
+
+Thank you! 💙💛
